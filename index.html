@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-image"></div>
+            <div class="header-content">
+                <h1>Your Name</h1>
+                <div class="subtitle">Designer • Developer • Creative Thinker</div>
+                <p class="about-text">
+                    A passionate creator with a love for building meaningful digital experiences. 
+                    I believe in the intersection of design and functionality, where beautiful 
+                    interfaces meet thoughtful engineering. When I'm not coding, you'll find me 
+                    exploring nature, reading, or experimenting with new creative hobbies.
+                </p>
+                <button class="more-about-toggle">
+                    <span>More About Me</span>
+                    <span class="arrow">▼</span>
+                </button>
+                <div class="more-about-content">
+                    <div class="hobbies-carousel-section">
+                        <div class="hobbies-main-carousel">
+                            <div class="hobbies-track">
+                                <!-- Photography Hobby -->
+                                <div class="hobby-showcase">
+                                    <div class="hobby-showcase-header">
+                                        <h3 class="hobby-showcase-title">Photography</h3>
+                                    </div>
+                                    <div class="hobby-carousel" data-carousel="photography">
+                                        <div class="carousel-container">
+                                            <div class="carousel-track">
+                                                <div class="carousel-slide">Photography Image 1</div>
+                                                <div class="carousel-slide">Photography Image 2</div>
+                                                <div class="carousel-slide">Photography Image 3</div>
+                                                <div class="carousel-slide">Photography Image 4</div>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-controls">
+                                            <button class="carousel-btn prev">◀</button>
+                                            <button class="carousel-btn next">▶</button>
+                                        </div>
+                                        <div class="carousel-indicators">
+                                            <span class="carousel-dot active"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                        </div>
+                                    </div>
+                                    <p class="hobby-description">
+                                        I love capturing moments in nature and urban landscapes. Film photography 
+                                        has taught me patience and intentionality, while digital allows me to 
+                                        experiment with light and composition endlessly.
+                                    </p>
+                                </div>
+
+                                <!-- Hiking Hobby -->
+                                <div class="hobby-showcase">
+                                    <div class="hobby-showcase-header">
+                                        <h3 class="hobby-showcase-title">Hiking</h3>
+                                    </div>
+                                    <div class="hobby-carousel" data-carousel="hiking">
+                                        <div class="carousel-container">
+                                            <div class="carousel-track">
+                                                <div class="carousel-slide">Hiking Image 1</div>
+                                                <div class="carousel-slide">Hiking Image 2</div>
+                                                <div class="carousel-slide">Hiking Image 3</div>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-controls">
+                                            <button class="carousel-btn prev">◀</button>
+                                            <button class="carousel-btn next">▶</button>
+                                        </div>
+                                        <div class="carousel-indicators">
+                                            <span class="carousel-dot active"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                        </div>
+                                    </div>
+                                    <p class="hobby-description">
+                                        There's nothing like disconnecting from technology and reconnecting 
+                                        with nature. I try to hit the trails every weekend, exploring new 
+                                        paths and challenging myself with longer distances.
+                                    </p>
+                                </div>
+
+                                <!-- Cooking Hobby -->
+                                <div class="hobby-showcase">
+                                    <div class="hobby-showcase-header">
+                                        <h3 class="hobby-showcase-title">Cooking</h3>
+                                    </div>
+                                    <div class="hobby-carousel" data-carousel="cooking">
+                                        <div class="carousel-container">
+                                            <div class="carousel-track">
+                                                <div class="carousel-slide">Cooking Image 1</div>
+                                                <div class="carousel-slide">Cooking Image 2</div>
+                                                <div class="carousel-slide">Cooking Image 3</div>
+                                                <div class="carousel-slide">Cooking Image 4</div>
+                                                <div class="carousel-slide">Cooking Image 5</div>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-controls">
+                                            <button class="carousel-btn prev">◀</button>
+                                            <button class="carousel-btn next">▶</button>
+                                        </div>
+                                        <div class="carousel-indicators">
+                                            <span class="carousel-dot active"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                        </div>
+                                    </div>
+                                    <p class="hobby-description">
+                                        Cooking is my creative outlet in the kitchen. I enjoy experimenting 
+                                        with different cuisines, especially Italian and Japanese, and love 
+                                        hosting dinner parties for friends and family.
+                                    </p>
+                                </div>
+
+                                <!-- Reading Hobby -->
+                                <div class="hobby-showcase">
+                                    <div class="hobby-showcase-header">
+                                        <h3 class="hobby-showcase-title">Reading</h3>
+                                    </div>
+                                    <div class="hobby-carousel" data-carousel="reading">
+                                        <div class="carousel-container">
+                                            <div class="carousel-track">
+                                                <div class="carousel-slide">Reading Image 1</div>
+                                                <div class="carousel-slide">Reading Image 2</div>
+                                                <div class="carousel-slide">Reading Image 3</div>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-controls">
+                                            <button class="carousel-btn prev">◀</button>
+                                            <button class="carousel-btn next">▶</button>
+                                        </div>
+                                        <div class="carousel-indicators">
+                                            <span class="carousel-dot active"></span>
+                                            <span class="carousel-dot"></span>
+                                            <span class="carousel-dot"></span>
+                                        </div>
+                                    </div>
+                                    <p class="hobby-description">
+                                        I'm always in the middle of at least two books – usually one fiction 
+                                        for pleasure and one non-fiction for learning. Science fiction and 
+                                        philosophy are my favorite genres.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hobbies-nav">
+                            <button class="hobbies-nav-btn hobbies-prev">◀</button>
+                            <div class="hobbies-indicators">
+                                <span class="hobbies-dot active"></span>
+                                <span class="hobby-counter">1 / 4</span>
+                                <span class="hobbies-dot"></span>
+                                <span class="hobbies-dot"></span>
+                                <span class="hobbies-dot"></span>
+                            </div>
+                            <button class="hobbies-nav-btn hobbies-next">▶</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="section">
+            <h2>Education</h2>
+            <div class="education-item scroll-reveal-left">
+                <div class="education-title">Bachelor of Science in Computer Science</div>
+                <div class="education-school">University Name</div>
+                <div class="education-year">2019 – 2023</div>
+            </div>
+            <div class="education-item scroll-reveal-right">
+                <div class="education-title">Master of Science in Human-Computer Interaction</div>
+                <div class="education-school">University Name</div>
+                <div class="education-year">2023 – 2025</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">Project Image</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-title">Portfolio Website</div>
+                            <div class="project-tag">Web</div>
+                        </div>
+                        <div class="project-description">
+                            A minimalist portfolio showcasing my design and development work. 
+                            Built with a focus on performance, accessibility, and clean aesthetics.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">Project Image</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-title">Task Management App</div>
+                            <div class="project-tag">Mobile</div>
+                        </div>
+                        <div class="project-description">
+                            A productivity app that helps users organize their daily tasks with 
+                            an intuitive interface and smart scheduling features.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">React Native</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">Project Image</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-title">Weather Dashboard</div>
+                            <div class="project-tag">Web</div>
+                        </div>
+                        <div class="project-description">
+                            An elegant weather application featuring real-time data visualization, 
+                            forecasts, and location-based weather alerts.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">Vue.js</span>
+                            <span class="tech-badge">D3.js</span>
+                            <span class="tech-badge">OpenWeather API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">Project Image</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-title">Design System Library</div>
+                            <div class="project-tag">Component</div>
+                        </div>
+                        <div class="project-description">
+                            A comprehensive design system with reusable components, design tokens, 
+                            and documentation for building consistent user interfaces.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Storybook</span>
+                            <span class="tech-badge">CSS Modules</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category scroll-reveal">
+                    <h3 class="skill-category-title">Frontend Development</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category scroll-reveal">
+                    <h3 class="skill-category-title">Backend & Database</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">GraphQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category scroll-reveal">
+                    <h3 class="skill-category-title">Design & Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Adobe XD</span>
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Accessibility</span>
+                    </div>
+                </div>
+
+                <div class="skill-category scroll-reveal">
+                    <h3 class="skill-category-title">Development Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Agile/Scrum</span>
+                        <span class="skill-tag">Jest</span>
+                        <span class="skill-tag">Cypress</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // More About Me toggle
+        const moreAboutToggle = document.querySelector('.more-about-toggle');
+        const moreAboutContent = document.querySelector('.more-about-content');
+
+        moreAboutToggle.addEventListener('click', () => {
+            moreAboutToggle.classList.toggle('active');
+            moreAboutContent.classList.toggle('expanded');
+        });
+
+        // Main hobbies carousel navigation
+        const hobbiesTrack = document.querySelector('.hobbies-track');
+        const hobbiesPrevBtn = document.querySelector('.hobbies-prev');
+        const hobbiesNextBtn = document.querySelector('.hobbies-next');
+        const hobbiesDots = document.querySelectorAll('.hobbies-dot');
+        const hobbyCounter = document.querySelector('.hobby-counter');
+        const totalHobbies = document.querySelectorAll('.hobby-showcase').length;
+        
+        let currentHobbyIndex = 0;
+
+        function updateHobbiesCarousel() {
+            hobbiesTrack.style.transform = `translateX(-${currentHobbyIndex * 100}%)`;
+            
+            // Update dots
+            hobbiesDots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentHobbyIndex);
+            });
+
+            // Update counter
+            hobbyCounter.textContent = `${currentHobbyIndex + 1} / ${totalHobbies}`;
+
+            // Update button states
+            hobbiesPrevBtn.disabled = currentHobbyIndex === 0;
+            hobbiesNextBtn.disabled = currentHobbyIndex === totalHobbies - 1;
+        }
+
+        hobbiesPrevBtn.addEventListener('click', () => {
+            if (currentHobbyIndex > 0) {
+                currentHobbyIndex--;
+                updateHobbiesCarousel();
+            }
+        });
+
+        hobbiesNextBtn.addEventListener('click', () => {
+            if (currentHobbyIndex < totalHobbies - 1) {
+                currentHobbyIndex++;
+                updateHobbiesCarousel();
+            }
+        });
+
+        hobbiesDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentHobbyIndex = index;
+                updateHobbiesCarousel();
+            });
+        });
+
+        // Individual hobby image carousels
+        document.querySelectorAll('.hobby-carousel').forEach(carousel => {
+            const track = carousel.querySelector('.carousel-track');
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const prevBtn = carousel.querySelector('.prev');
+            const nextBtn = carousel.querySelector('.next');
+            const dots = carousel.querySelectorAll('.carousel-dot');
+            
+            let currentIndex = 0;
+            const totalSlides = slides.length;
+
+            function updateCarousel() {
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                
+                // Update dots
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentIndex);
+                });
+
+                // Update button states
+                prevBtn.disabled = currentIndex === 0;
+                nextBtn.disabled = currentIndex === totalSlides - 1;
+            }
+
+            prevBtn.addEventListener('click', () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    updateCarousel();
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentIndex < totalSlides - 1) {
+                    currentIndex++;
+                    updateCarousel();
+                }
+            });
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentIndex = index;
+                    updateCarousel();
+                });
+            });
+
+            updateCarousel();
+        });
+
+        updateHobbiesCarousel();
+
+        // Scroll reveal animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all scroll reveal elements
+        document.querySelectorAll('.scroll-reveal, .scroll-reveal-left, .scroll-reveal-right').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
